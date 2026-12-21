@@ -7,7 +7,6 @@ admin cfp_preview
 admin champion_hero_preview
 admin channels
 admin launch_cards
-admin notify_mode
 admin play_type
 admin reload_emoji
 admin reload_teams
