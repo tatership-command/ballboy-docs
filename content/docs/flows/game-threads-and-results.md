@@ -87,9 +87,8 @@ If `/admin channels game_thread` is pointed at a **forum channel** instead of a
 text channel, each game becomes a forum **post** instead of a thread. The starter
 content is plain stacked markdown (no embed — forum previews render the starter
 message's text, not an embed) with the same button grid underneath. Lifecycle
-(rename on result, archive+lock, re-provision) works the same either way; members
-who follow the league's lurker role are added as post followers rather than pinged
-inline.
+(rename on result, archive+lock, re-provision) works the same either way; the
+notification roles are mentioned in the post.
 
 ## Related commands
 

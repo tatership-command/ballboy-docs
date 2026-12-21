@@ -98,11 +98,11 @@ phase) for the whole league.
   buttons tied to the league's **lurker role** (configured with
   {{< relref "/docs/commands/admin" >}} `/admin roles` or
   `/league settings`). Clicking 🔔 Opt In grants you that role; clicking
-  🔕 Opt Out removes it. Holding the lurker role means Ball Boy automatically
-  adds you as a follower to every game thread it creates (both on fresh
-  provisioning and when a thread is re-provisioned), so you can follow along on
-  games you're not personally playing in without hunting through the channel
-  list for new threads every week.
+  🔕 Opt Out removes it. Holding the lurker role means Ball Boy mentions that
+  role on each freshly created game thread (not again when a thread is
+  re-provisioned), so you can follow along on games you're not personally
+  playing in without hunting through the channel list for new threads every
+  week.
 
 ## Troubleshooting
 
